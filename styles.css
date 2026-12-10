@@ -118,6 +118,17 @@ summary { padding: 11px 0; font-weight: 650; }
 .disclosure { margin-top: 10px; font-size: 14px; }
 .disclosure > p { padding-bottom: 4px; }
 .notice { border-left: 3px solid #b6a454; padding: 9px 12px; margin-bottom: 12px; background: #fff7d8; overflow-wrap: anywhere; }
+/* 하루 물 소비 비교 */
+.scenarios { margin-top: 16px; }
+.scenarios .notice { margin-top: 14px; }
+.table-scroll { overflow-x: auto; margin-top: 16px; }
+.scenario-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 14px; }
+.scenario-table th, .scenario-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.scenario-table th:first-child { text-align: left; }
+.scenario-table thead th { color: var(--muted); font-weight: 650; }
+.scenario-table .row-error { text-align: left; color: var(--error); white-space: normal; }
+.scenario-figure { margin: 18px 0 0; }
+.scenario-figure figcaption { margin-top: 6px; }
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 36px); }
   .masthead-inner { min-height: 58px; }
